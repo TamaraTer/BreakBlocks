@@ -1,0 +1,115 @@
+.button {
+    -fx-background-color: black; /* Sfondo nero */
+    -fx-text-fill: white; /* Testo bianco */
+    -fx-font-family: "QtQuickControls"; /* Font QtQuickControls */
+    -fx-font-size: 16px; /* Dimensione del font */
+    -fx-border-color: white; /* Contorno bianco */
+    -fx-border-width: 2px; /* Spessore del contorno */
+    -fx-padding: 10px; /* Padding interno */
+    -fx-border-radius: 5px; /* Angoli arrotondati per il contorno */
+    -fx-background-radius: 5px; /* Angoli arrotondati per lo sfondo */
+}
+
+.button1 {
+    -fx-background-color: transparent;
+    -fx-text-fill: black;
+    -fx-font-family: "QtQuickControls"; /* Font QtQuickControls */
+    -fx-font-size: 12px; /* Dimensione del font */
+    -fx-border-color: black;
+    -fx-border-width: 1 px; /* Spessore del contorno */
+    -fx-padding: 3px; /* Padding interno */
+    -fx-border-radius: 4px; /* Angoli arrotondati per il contorno */
+    -fx-background-radius: 4px; /* Angoli arrotondati per lo sfondo */
+}
+
+/* Stile per le label */
+.label {
+    -fx-text-fill: black;
+    -fx-font-family: "QtQuickControls"; /* Font QtQuickControls */
+    -fx-font-size: 35 px; /* Dimensione del font */
+    -fx-background-color: transparent;
+    -fx-padding: 5px; /* Padding interno per la label */
+    -fx-border-color: white; /* Contorno bianco */
+    -fx-border-width: 2px; /* Spessore del contorno */
+    -fx-border-radius: 5px; /* Angoli arrotondati per il contorno */
+    -fx-background-radius: 5px; /* Angoli arrotondati per lo sfondo */
+}
+
+/* Stile per le label */
+.labelVictory {
+    -fx-text-fill: white;
+    -fx-font-family: "QtQuickControls"; /* Font QtQuickControls */
+    -fx-font-size: 25 px; /* Dimensione del font */
+    -fx-background-color: transparent;
+    -fx-padding: 5px; /* Padding interno per la label */
+    -fx-border-color: white; /* Contorno bianco */
+    -fx-border-width: 2px; /* Spessore del contorno */
+    -fx-border-radius: 5px; /* Angoli arrotondati per il contorno */
+    -fx-background-radius: 5px; /* Angoli arrotondati per lo sfondo */
+}
+
+.labelFinalVictory {
+    -fx-text-fill: white;
+    -fx-font-family: "QtQuickControls"; /* Font QtQuickControls */
+    -fx-font-size: 20 px; /* Dimensione del font */
+    -fx-background-color: transparent;
+    -fx-padding: 5px; /* Padding interno per la label */
+    -fx-border-color: white; /* Contorno bianco */
+    -fx-border-width: 2px; /* Spessore del contorno */
+    -fx-border-radius: 5px; /* Angoli arrotondati per il contorno */
+    -fx-background-radius: 5px; /* Angoli arrotondati per lo sfondo */
+}
+
+
+
+
+.errorlabel {
+    -fx-text-fill: #ef1111;
+    -fx-font-family: "QtQuickControls"; /* Font QtQuickControls */
+    -fx-font-size: 28 px; /* Dimensione del font */
+    -fx-background-color: transparent;
+    -fx-padding: 5px; /* Padding interno per la label */
+    -fx-border-color: transparent;
+    -fx-border-width: 2px; /* Spessore del contorno */
+    -fx-border-radius: 5px; /* Angoli arrotondati per il contorno */
+    -fx-background-radius: 5px; /* Angoli arrotondati per lo sfondo */
+}
+
+
+
+/* Stile per le combo box */
+.combo-box {
+    -fx-background-color: grey; /* Sfondo nero */
+    -fx-text-fill: white; /* Testo bianco */
+    -fx-font-family: "QtQuickControls"; /* Font QtQuickControls */
+    -fx-font-size: 13px; /* Dimensione del font */
+    -fx-border-color: white; /* Contorno bianco */
+    -fx-border-width: 1px; /* Spessore del contorno */
+    -fx-padding: 5px; /* Padding interno */
+    -fx-border-radius: 1px; /* Angoli arrotondati per il contorno */
+    -fx-background-radius: 1px; /* Angoli arrotondati per lo sfondo */
+}
+
+/* Stile per i popup della combo box */
+.combo-box .list-cell {
+    -fx-text-fill: white; /* Testo bianco */
+    -fx-background-color: grey; /* Sfondo nero */
+    -fx-font-family: "QtQuickControls"; /* Font QtQuickControls */
+    -fx-font-size: 13px; /* Dimensione del font */
+}
+
+.combo-box .arrow {
+    -fx-background-color: white; /* Colore della freccia */
+}
+
+.text-field {
+    -fx-background-color: grey; /* Sfondo nero */
+    -fx-text-fill: white; /* Testo bianco */
+    -fx-font-family: "QtQuickControls";
+    -fx-font-size: 13px; /* Dimensione del font */
+    -fx-border-color: white; /* Contorno bianco */
+    -fx-border-width: 1px; /* Spessore del contorno */
+    -fx-padding: 5px; /* Padding interno */
+    -fx-border-radius: 1px;/* Angoli arrotondati per il contorno */
+    -fx-background-radius: 1px; /* Angoli arrotondati per lo sfondo */
+}

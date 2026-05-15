@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.paint.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane fx:id="window" maxHeight="650.0" maxWidth="600.0" minHeight="650.0" minWidth="600.0" prefHeight="650.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="breakblocks.view.NewGameView">
+    <children>
+        <ImageView fx:id="background1" fitHeight="653.0" fitWidth="602.0" layoutY="-1.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@background1.jpeg" />
+            </image>
+        </ImageView>
+        <Rectangle fx:id="gameTitleBackground" arcHeight="5.0" arcWidth="5.0" height="85.0" layoutX="107.0" layoutY="62.0" opacity="0.15" stroke="BLACK" strokeType="INSIDE" width="393.0">
+            <fill>
+                <LinearGradient endX="1.0" endY="1.0">
+                    <stops>
+                        <Stop>
+                            <color>
+                                <Color />
+                            </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                            <color>
+                                <Color red="1.0" green="1.0" blue="1.0" />
+                            </color>
+                        </Stop>
+                    </stops>
+                </LinearGradient>
+            </fill></Rectangle>
+        <Text fx:id="gameTitle" layoutX="130.0" layoutY="122.0" strokeType="OUTSIDE" strokeWidth="0.0" text="BREAK BLOCKS" textAlignment="CENTER">
+            <font>
+                <Font name="qtquickcontrols" size="50.0" />
+            </font>
+            <fill>
+                <LinearGradient cycleMethod="REFLECT" endY="0.011363607464414656" proportional="false" startX="0.03787882490591565" startY="0.3787878787878788">
+                    <stops>
+                        <Stop>
+                            <color>
+                                <Color red="0.027499999850988388" green="0.29745832085609436" blue="0.550000011920929" />
+                            </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                            <color>
+                                <Color red="1.0" green="1.0" blue="1.0" />
+                            </color>
+                        </Stop>
+                    </stops>
+                </LinearGradient>
+            </fill>
+        </Text>
+        <Button fx:id="mainMenuButton" layoutX="216.0" layoutY="557.0" mnemonicParsing="false" onAction="#goToMainMenu" prefHeight="42.4" prefWidth="186.0" stylesheets="@ButtonStyle.css" text="TORNA AL MENU'" textAlignment="CENTER" textFill="#0a0056" wrapText="true">
+            <font>
+                <Font name="qtquickcontrols" size="15.0" />
+            </font></Button>
+        <Rectangle fx:id="backgroundName" arcHeight="5.0" arcWidth="5.0" height="40.0" layoutX="106.0" layoutY="216.0" opacity="0.25" stroke="BLACK" strokeType="INSIDE" width="203.0">
+            <fill>
+                <LinearGradient endX="0.9166667100154993" endY="0.5416666793100762" startX="0.3560606051575054" startY="0.32575759020718664">
+                    <stops>
+                        <Stop>
+                            <color>
+                                <Color red="0.349317729473114" green="0.38638076186180115" blue="0.42105263471603394" />
+                            </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                            <color>
+                                <Color red="1.0" green="1.0" blue="1.0" />
+                            </color>
+                        </Stop>
+                    </stops>
+                </LinearGradient>
+            </fill>
+        </Rectangle>
+        <Text fx:id="nameText" fill="#fcfbfb" layoutX="166.0" layoutY="241.0" strokeType="OUTSIDE" strokeWidth="0.0" text="NICKNAME">
+            <font>
+                <Font name="qtquickcontrols" size="17.0" />
+            </font>
+        </Text>
+        <Rectangle fx:id="backgroundColor" arcHeight="5.0" arcWidth="5.0" height="40.0" layoutX="106.0" layoutY="284.0" opacity="0.25" stroke="BLACK" strokeType="INSIDE" width="203.0">
+            <fill>
+                <LinearGradient endX="0.9166667100154993" endY="0.5416666793100762" startX="0.3560606051575054" startY="0.32575759020718664">
+                    <stops>
+                        <Stop>
+                            <color>
+                                <Color red="0.349317729473114" green="0.38638076186180115" blue="0.42105263471603394" />
+                            </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                            <color>
+                                <Color red="1.0" green="1.0" blue="1.0" />
+                            </color>
+                        </Stop>
+                    </stops>
+                </LinearGradient>
+            </fill>
+        </Rectangle>
+        <Text fx:id="colorText" fill="#fcfbfb" layoutX="131.0" layoutY="309.0" strokeType="OUTSIDE" strokeWidth="0.0" text="COLORE NAVICELLA">
+            <font>
+                <Font name="qtquickcontrols" size="17.0" />
+            </font>
+        </Text>
+      <Button fx:id="NewGame" layoutX="216.0" layoutY="427.0" mnemonicParsing="false" onAction="#startGame" prefHeight="42.4" prefWidth="186.0" stylesheets="@ButtonStyle.css" text="AVVIO GIOCO" textAlignment="CENTER" textFill="#0a0056">
+         <font>
+            <Font name="qtquickcontrols" size="15.0" />
+         </font>
+      </Button>
+      <ComboBox fx:id="insertColor" layoutX="355.0" layoutY="291.0" prefHeight="25.0" prefWidth="140.0" promptText="Scegli colore" visibleRowCount="5" />
+      <TextField fx:id="insertNickname" alignment="CENTER" layoutX="355.0" layoutY="223.0" prefHeight="25.0" prefWidth="140.0" promptText="Inserisci il nickname">
+         <font>
+            <Font name="qtquickcontrols" size="13.0" />
+         </font>
+      </TextField>
+      <Label fx:id="errorMessage" alignment="CENTER" contentDisplay="CENTER" layoutX="26.0" layoutY="354.0" prefHeight="48.0" prefWidth="555.0" styleClass="errorlabel" stylesheets="@ButtonStyle.css" textAlignment="CENTER" textFill="#ef1111" textOverrun="CENTER_ELLIPSIS">
+         <font>
+            <Font name="System Bold" size="22.0" />
+         </font></Label>
+    </children>
+</AnchorPane>

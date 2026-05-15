@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.paint.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane fx:id="window" maxHeight="650.0" maxWidth="600.0" minHeight="650.0" minWidth="600.0" prefHeight="650.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="breakblocks.view.MainMenu">
+   <children>
+      <ImageView fx:id="background1" fitHeight="653.0" fitWidth="602.0" layoutY="-1.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@background1.jpeg" />
+         </image>
+      </ImageView>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" height="85.0" layoutX="100.0" layoutY="62.0" opacity="0.15" stroke="BLACK" strokeType="INSIDE" width="400.0">
+         <fill>
+            <LinearGradient endX="1.0" endY="1.0">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="1.0" green="1.0" blue="1.0" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </fill></Rectangle>
+      <Text layoutX="130.0" layoutY="122.0" strokeType="OUTSIDE" strokeWidth="0.0" text="BREAK BLOCKS" textAlignment="CENTER">
+         <font>
+            <Font name="qtquickcontrols" size="50.0" />
+         </font>
+         <fill>
+            <LinearGradient cycleMethod="REFLECT" endY="0.011363607464414656" proportional="false" startX="0.03787882490591565" startY="0.3787878787878788">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color red="0.027499999850988388" green="0.29745832085609436" blue="0.550000011920929" />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="1.0" green="1.0" blue="1.0" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </fill>
+      </Text>
+      <Button fx:id="newGameButton" alignment="CENTER" contentDisplay="TOP" layoutX="207.0" layoutY="217.0" mnemonicParsing="false" onAction="#newGame" prefHeight="42.4" prefWidth="186.0" stylesheets="@ButtonStyle.css" text="AVVIO DEL GIOCO" textAlignment="CENTER" textFill="#0a0056">
+         <font>
+            <Font name="qtquickcontrols" size="16.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="DISAPPEAR" />
+         </cursor>
+      </Button>
+      <Button fx:id="sutorialButton" layoutX="208.0" layoutY="282.0" mnemonicParsing="false" onAction="#openTutorial" prefHeight="42.4" prefWidth="186.0" stylesheets="@ButtonStyle.css" text="TUTORIAL" textAlignment="CENTER" textFill="#0a0056">
+         <font>
+            <Font name="qtquickcontrols" size="16.0" />
+         </font>
+      </Button>
+      <Button fx:id="settingsButton" layoutX="208.0" layoutY="348.0" mnemonicParsing="false" onAction="#openSettings" prefHeight="42.4" prefWidth="186.0" stylesheets="@ButtonStyle.css" text="IMPOSTAZIONI" textAlignment="CENTER" textFill="#0a0056">
+         <font>
+            <Font name="qtquickcontrols" size="16.0" />
+         </font>
+      </Button>
+      <Button fx:id="loadGameButton" layoutX="208.0" layoutY="410.0" mnemonicParsing="false" onAction="#loadGame" prefHeight="42.4" prefWidth="186.0" stylesheets="@ButtonStyle.css" text="RIPRISTINO PARTITA" textAlignment="CENTER" textFill="#0a0056" wrapText="true">
+         <font>
+            <Font name="qtquickcontrols" size="16.0" />
+         </font>
+      </Button>
+      <Button fx:id="exitGameButton" layoutX="208.0" layoutY="472.0" mnemonicParsing="false" onAction="#closeButtonAction" prefHeight="42.4" prefWidth="186.0" stylesheets="@ButtonStyle.css" text="ESCI DAL GIOCO" textAlignment="CENTER" textFill="#0a0056" wrapText="true">
+         <font>
+            <Font name="qtquickcontrols" size="16.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

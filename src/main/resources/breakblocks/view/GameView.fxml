@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.paint.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane fx:id="window" maxHeight="650.0" maxWidth="600.0" minHeight="650.0" minWidth="600.0" prefHeight="650.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="breakblocks.view.GameView">
+    <children>
+        <ImageView fx:id="levelImage" fitHeight="653.0" fitWidth="602.0" pickOnBounds="true" preserveRatio="true" />
+        <Rectangle fx:id="rectangleMenu" arcHeight="10.0" arcWidth="10.0" fill="#6a686b" height="32.0" layoutX="20.0" layoutY="20.0" opacity="0.94" stroke="BLACK" strokeType="INSIDE" width="561.0" />
+        <Button fx:id="saveandexitbutton" layoutX="30.0" layoutY="25.0" maxHeight="42.0" minHeight="22.0" mnemonicParsing="false" onAction="#goToMainMenu" prefHeight="22.0" prefWidth="115.0" styleClass="button1" stylesheets="@ButtonStyle.css" text="SALVA ED ESCI" />
+        <Label fx:id="timerLabel" layoutX="416.0" layoutY="25.0" prefHeight="22.0" prefWidth="56.0" textFill="#201919">
+            <font>
+                <Font size="15.0" />
+            </font>
+        </Label>
+        <Text fx:id="timerText" layoutX="373.0" layoutY="40.0" strokeType="OUTSIDE" strokeWidth="0.0" text="TIMER :">
+         <font>
+            <Font name="qtquickcontrols" size="12.0" />
+         </font></Text>
+        <Label fx:id="lifeLabel" layoutX="514.0" layoutY="25.0" prefHeight="22.0" prefWidth="56.0" textFill="#201919">
+            <font>
+                <Font size="15.0" />
+            </font>
+        </Label>
+        <Text fx:id="lifeText" layoutX="482.0" layoutY="40.0" strokeType="OUTSIDE" strokeWidth="0.0" text="VITE :">
+         <font>
+            <Font name="qtquickcontrols" size="12.0" />
+         </font></Text>
+      <Label fx:id="nicknameLabel" layoutX="236.0" layoutY="26.0" prefHeight="20.0" prefWidth="130.0" textAlignment="CENTER">
+         <font>
+            <Font name="qtquickcontrols" size="14.0" />
+         </font></Label>
+      <Text fx:id="nicknameText" layoutX="170.0" layoutY="40.0" strokeType="OUTSIDE" strokeWidth="0.0" text="NICKNAME :">
+         <font>
+            <Font name="qtquickcontrols" size="12.0" />
+         </font></Text>
+      <Rectangle fx:id="popUpRectangle" arcHeight="5.0" arcWidth="5.0" height="196.0" layoutX="57.0" layoutY="383.0" opacity="0.6" stroke="BLACK" strokeType="INSIDE" width="485.0">
+         <fill>
+            <LinearGradient endX="1.0">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="0.6000000238418579" green="0.5133333206176758" blue="0.5133333206176758" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </fill></Rectangle>
+      <Button fx:id="mainButton" layoutX="95.0" layoutY="518.0" mnemonicParsing="false" onAction="#goToMainMenu" prefHeight="42.4" prefWidth="186.0" stylesheets="@ButtonStyle.css" text="TORNA AL MENU'" textFill="#0a0056">
+         <font>
+            <Font name="qtquickcontrols" size="12.0" />
+         </font></Button>
+      <Button fx:id="nextLevelButton" layoutX="324.0" layoutY="518.0" mnemonicParsing="false" onAction="#nextLevel" prefHeight="26.0" prefWidth="183.0" stylesheets="@ButtonStyle.css" text="PROSSIMO LIVELLO" textFill="#0a0056">
+         <font>
+            <Font name="qtquickcontrols" size="13.0" />
+         </font></Button>
+      <Button fx:id="mainButton1" layoutX="208.0" layoutY="518.0" mnemonicParsing="false" onAction="#goToMainMenu" prefHeight="42.4" prefWidth="186.0" stylesheets="@ButtonStyle.css" text="TORNA AL MENU'" textFill="#0a0056">
+         <font>
+            <Font name="qtquickcontrols" size="12.0" />
+         </font>
+      </Button>
+      <Label fx:id="resultLabel" alignment="CENTER" layoutX="66.0" layoutY="411.0" prefHeight="84.0" prefWidth="466.0" styleClass="labelVictory" stylesheets="@ButtonStyle.css" textAlignment="CENTER" wrapText="true">
+         <font>
+            <Font name="qtquickcontrols" size="25.0" />
+         </font></Label>
+      <AnchorPane fx:id="victoryPane" layoutX="76.0" layoutY="88.0" prefHeight="450.0" prefWidth="448.0">
+         <children>
+            <ImageView fx:id="cup" fitHeight="450.0" fitWidth="486.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@cup.jpg" />
+               </image>
+            </ImageView>
+            <Label fx:id="resultFinalLabel" alignment="CENTER" layoutX="61.0" layoutY="14.0" prefHeight="12.0" prefWidth="327.0" styleClass="labelFinalVictory" stylesheets="@ButtonStyle.css" textAlignment="CENTER" wrapText="true">
+               <font>
+                  <Font name="qtquickcontrols" size="25.0" />
+               </font>
+            </Label>
+            <Button fx:id="mainButton2" layoutX="132.0" layoutY="393.0" mnemonicParsing="false" onAction="#goToMainMenu" prefHeight="42.4" prefWidth="186.0" stylesheets="@ButtonStyle.css" text="TORNA AL MENU'" textFill="#0a0056">
+               <font>
+                  <Font name="qtquickcontrols" size="12.0" />
+               </font>
+            </Button>
+         </children>
+      </AnchorPane>
+    </children>
+</AnchorPane>
